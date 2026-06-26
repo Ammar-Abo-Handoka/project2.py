@@ -1,9 +1,9 @@
 str_length = input ("Please type length :\n")
 str_width = input ("Please type width :\n")
 str_price = input ("How much for 1 meter/ :\n")
-length = int (str_length)
-width = int (str_width)
-price = int(str_price)
+length = float (str_length)
+width = float (str_width)
+price = float(str_price)
 area = length * width
 total_price = area * price
 str_area = str (area)
